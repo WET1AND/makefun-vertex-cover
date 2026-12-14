@@ -1,3 +1,6 @@
+# Parent review 2026-12-14 evening retry: re-checked the complement
+# reduction and the greedy-coloring bound against the sample cases
+# (answers 3/3/2) before resubmitting after the morning GitHub limit.
 # Minimum vertex cover, exact. Answer = N - (maximum independent set size),
 # and a maximum independent set in G is a maximum clique in the complement
 # graph, solved with Tomita-style MCQ branch-and-bound: greedy coloring of
